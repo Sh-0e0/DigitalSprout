@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="푸른산청 방명록 - 방문객 여러분의 소중한 흔적을 남겨주세요">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="방명록 - 푸른산청">
+  <meta property="og:description" content="푸른산청을 방문하신 여러분의 소중한 흔적을 남겨주세요">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&q=80">
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+  <title>방명록 - 푸른산청</title>
+  <link rel="stylesheet" href="../css/style.css?v=2">
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ========== 헤더 ========== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="../index.html" class="logo">
+        <span class="logo__icon">&#127795;</span>
+        <span>푸른산청</span>
+      </a>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="../index.html" class="nav__link">홈</a></li>
+          <li><a href="about.html" class="nav__link">지역소개</a></li>
+          <li><a href="attractions.html" class="nav__link">관광명소</a></li>
+          <li><a href="events.html" class="nav__link">축제/이벤트</a></li>
+          <li><a href="products.html" class="nav__link">특산물</a></li>
+          <li><a href="accommodation.html" class="nav__link">숙박/음식</a></li>
+          <li><a href="gallery.html" class="nav__link">갤러리</a></li>
+          <li><a href="guestbook.html" class="nav__link active">방명록</a></li>
+        </ul>
+        <a href="contact.html" class="nav__cta">방문문의</a>
+        <button class="nav__toggle" aria-label="메뉴 열기">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== 페이지 헤더 ========== -->
+  <section class="page-header">
+    <div class="container">
+      <h1>방명록</h1>
+      <p>푸른산청을 방문하신 여러분의 소중한 흔적을 남겨주세요</p>
+    </div>
+  </section>
+
+  <!-- ========== 빵조각 ========== -->
+  <nav class="breadcrumb">
+    <div class="container">
+      <ol>
+        <li><a href="../index.html">홈</a></li>
+        <li>방명록</li>
+      </ol>
+    </div>
+  </nav>
+
+  <!-- ========== 방명록 작성 폼 ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="section__title reveal">
+        <h2>방명록 <span class="accent">작성하기</span></h2>
+        <p>자유롭게 방문 소감을 남겨주세요</p>
+      </div>
+      <div class="guestbook-form-wrap reveal" data-delay="1">
+        <form id="guestbook-form" class="guestbook-form card">
+          <div class="card__body">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="gb-name">이름 &#42;</label>
+                <input type="text" id="gb-name" name="name" maxlength="30" placeholder="홍길동" required>
+              </div>
+              <div class="form-group">
+                <label for="gb-password">비밀번호 &#42;</label>
+                <input type="password" id="gb-password" name="password" maxlength="20" minlength="4" placeholder="삭제 시 필요 (4~20자)" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="gb-message">메시지 &#42;</label>
+              <textarea id="gb-message" name="message" rows="4" maxlength="500" placeholder="방문 소감을 자유롭게 남겨주세요 (최대 500자)" required></textarea>
+              <div class="char-count"><span id="gb-char-count">0</span> / 500</div>
+            </div>
+            <button type="submit" class="btn btn--dark guestbook-form__submit" id="gb-submit">방명록 남기기</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 방명록 목록 ========== -->
+  <section class="section section--gray">
+    <div class="container">
+      <div class="section__title reveal">
+        <h2>방문객 <span class="accent">방명록</span></h2>
+        <p id="gb-count-text">여러분이 남겨주신 소중한 이야기들</p>
+      </div>
+      <div id="guestbook-list" class="guestbook-list reveal" data-delay="1">
+        <!-- 방명록 항목은 JS로 동적 렌더링 -->
+      </div>
+      <div id="guestbook-pagination" class="pagination"></div>
+    </div>
+  </section>
+
+  <!-- ========== 푸터 ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="../index.html" class="logo">
+            <span class="logo__icon">&#127795;</span>
+            <span>푸른산청</span>
+          </a>
+          <p>자연과 문화가 숨 쉬는 도시, 푸른산청<br>언제나 방문객 여러분을 환영합니다.</p>
+        </div>
+        <div class="footer__col">
+          <h4>사이트맵</h4>
+          <ul>
+            <li><a href="about.html">지역소개</a></li>
+            <li><a href="attractions.html">관광명소</a></li>
+            <li><a href="events.html">축제/이벤트</a></li>
+            <li><a href="products.html">특산물</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>여행안내</h4>
+          <ul>
+            <li><a href="accommodation.html">숙박/음식</a></li>
+            <li><a href="gallery.html">갤러리</a></li>
+            <li><a href="guestbook.html">방명록</a></li>
+            <li><a href="contact.html">방문문의</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>고객센터</h4>
+          <ul>
+            <li>&#9742; 055-000-0000</li>
+            <li>&#9993; info@greensancheong.kr</li>
+            <li>평일 09:00 ~ 18:00</li>
+            <li>주말/공휴일 휴무</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="current-year"></span> 푸른산청 지역홍보. All rights reserved.</p>
+        <div>
+          <a href="#">개인정보처리방침</a> &nbsp;|&nbsp;
+          <a href="#">이용약관</a> &nbsp;|&nbsp;
+          <a href="#">저작권정책</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" aria-label="맨 위로">&#8593;</button>
+
+  <script src="../js/main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script type="module" src="../js/guestbook.js?v=3"></script>
+</body>
+</html>

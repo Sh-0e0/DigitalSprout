@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="푸른산청 관광명소 - 자연경관, 문화유산, 체험관광 명소 안내">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="관광명소 - 푸른산청">
+  <meta property="og:description" content="푸른산청 관광명소 - 자연경관, 문화유산, 체험관광 명소 안내">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1200&q=80">
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+  <title>관광명소 - 푸른산청</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ========== 헤더 ========== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="../index.html" class="logo">
+        <span class="logo__icon">&#127795;</span>
+        <span>푸른산청</span>
+      </a>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="../index.html" class="nav__link">홈</a></li>
+          <li><a href="about.html" class="nav__link">지역소개</a></li>
+          <li><a href="attractions.html" class="nav__link active">관광명소</a></li>
+          <li><a href="events.html" class="nav__link">축제/이벤트</a></li>
+          <li><a href="products.html" class="nav__link">특산물</a></li>
+          <li><a href="accommodation.html" class="nav__link">숙박/음식</a></li>
+          <li><a href="gallery.html" class="nav__link">갤러리</a></li>
+          <li><a href="guestbook.html" class="nav__link">방명록</a></li>
+        </ul>
+        <a href="contact.html" class="nav__cta">방문문의</a>
+        <button class="nav__toggle" aria-label="메뉴 열기">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== 페이지 헤더 ========== -->
+  <section class="page-header">
+    <div class="container">
+      <h1>관광명소</h1>
+      <p>푸른산청이 자랑하는 아름다운 명소들을 만나보세요</p>
+    </div>
+  </section>
+
+  <!-- ========== 빵조각 ========== -->
+  <nav class="breadcrumb">
+    <div class="container">
+      <ol>
+        <li><a href="../index.html">홈</a></li>
+        <li>관광명소</li>
+      </ol>
+    </div>
+  </nav>
+
+  <!-- ========== 명소 목록 ========== -->
+  <section class="section">
+    <div class="container">
+
+      <div class="section__title reveal">
+        <h2>관광 <span class="accent">명소</span></h2>
+        <p>카드를 클릭하면 상세 정보를 볼 수 있습니다</p>
+      </div>
+
+      <!-- 탭 메뉴 -->
+      <div data-tabs id="attractions-scope">
+        <div class="tabs">
+          <div class="tab active" data-tab="tab-all">전체</div>
+          <div class="tab" data-tab="tab-nature">자연경관</div>
+          <div class="tab" data-tab="tab-culture">문화유산</div>
+          <div class="tab" data-tab="tab-exp">체험관광</div>
+        </div>
+
+        <!-- 검색바 -->
+        <div class="search-bar" data-search data-search-scope="#attractions-scope">
+          <select>
+            <option>전체</option>
+            <option>자연경관</option>
+            <option>문화유산</option>
+            <option>체험관광</option>
+          </select>
+          <input type="text" placeholder="명소명 또는 키워드를 입력하세요">
+          <button type="button">검색</button>
+        </div>
+
+        <!-- 전체 -->
+        <div class="tab-panel active" id="tab-all">
+          <div class="card-grid">
+            <article class="card" data-card-id="attr-1">
+              <div class="card__image" style="background-image: url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&q=80');"></div>
+              <div class="card__body">
+                <span class="card__category">자연경관</span>
+                <h3 class="card__title">청령산 자연휴양림</h3>
+                <p class="card__text">원시림이 보존된 청정 자연휴양림으로 사계절 아름다운 풍경을 자랑합니다.</p>
+                <div class="card__meta">
+                  <span>&#128205; 산청읍</span>
+                  <span>&#128064; 1,234</span>
+                </div>
+              </div>
+            </article>
+            <article class="card" data-card-id="attr-2">
+              <div class="card__image" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Seated_stone_statue_of_Buddha_at_Samneung-gye_Namsan_in_Gyeongju%2C_Korea_03.jpg/960px-Seated_stone_statue_of_Buddha_at_Samneung-gye_Namsan_in_Gyeongju%2C_Korea_03.jpg');"></div>
+              <div class="card__body">
+                <span class="card__category">문화유산</span>
+                <h3 class="card__title">산청 고삼봉 석불</h3>
+                <p class="card__text">천년의 세월을 품은 석불로, 지역의 깊은 역사와 문화를 만날 수 있습니다.</p>
+                <div class="card__meta">
+                  <span>&#128205; 생초면</span>
+                  <span>&#128064; 987</span>
+                </div>
+              </div>
+            </article>
+            <article class="card" data-card-id="attr-3">
+              <div class="card__image" style="background-image: url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600&q=80');"></div>
+              <div class="card__body">
+                <span class="card__category">체험관광</span>
+                <h3 class="card__title">맑은물 생태체험장</h3>
+                <p class="card__text">1급수에 사는 물고기를 직접 관찰하고 생태를 체험할 수 있는 가족 명소입니다.</p>
+                <div class="card__meta">
+                  <span>&#128205; 금서면</span>
+                  <span>&#128064; 1,532</span>
+                </div>
+              </div>
+            </article>
+            <article class="card" data-card-id="attr-4">
+              <div class="card__image" style="background-image: url('https://images.pexels.com/photos/1460256/pexels-photo-1460256.jpeg?cs=tinysrgb&w=600&h=400&fit=crop');"></div>
+              <div class="card__body">
+                <span class="card__category">자연경관</span>
+                <h3 class="card__title">구만폭포 계곡</h3>
+                <p class="card__text">장장 9단으로 이어지는 웅장한 폭포와 청정 계곡수가 어우러진 명소입니다.</p>
+                <div class="card__meta">
+                  <span>&#128205; 신등면</span>
+                  <span>&#128064; 2,103</span>
+                </div>
+              </div>
+            </article>
+            <article class="card" data-card-id="attr-5">
+              <div class="card__image" style="background-image: url('https://images.pexels.com/photos/32536917/pexels-photo-32536917.jpeg?cs=tinysrgb&w=600&h=400&fit=crop');"></div>
+              <div class="card__body">
+                <span class="card__category">문화유산</span>
+                <h3 class="card__title">전통 한옥마을</h3>
+                <p class="card__text">조선시대 모습을 간직한 한옥마을에서 전통문화와 숙박을 체험하세요.</p>
+                <div class="card__meta">
+                  <span>&#128205; 산청읍</span>
+                  <span>&#128064; 3,421</span>
+                </div>
+              </div>
+            </article>
+            <article class="card" data-card-id="attr-6">
+              <div class="card__image" style="background-image: url('https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=600&q=80');"></div>
+              <div class="card__body">
+                <span class="card__category">체험관광</span>
+                <h3 class="card__title">산나물 채취 체험농장</h3>
+                <p class="card__text">봄철 직접 산나물을 채취하고 향토 요리를 배우는 건강한 체험 프로그램.</p>
+                <div class="card__meta">
+                  <span>&#128205; 신안면</span>
+                  <span>&#128064; 876</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 페이지네이션 -->
+          <div class="pagination" data-per-page="3">
+            <a href="#">&laquo;</a>
+            <a href="#" class="active">1</a>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <a href="#">4</a>
+            <a href="#">&raquo;</a>
+          </div>
+        </div>
+
+        <!-- 자연경관 -->
+        <div class="tab-panel" id="tab-nature" style="display:none;">
+          <div class="card-grid">
+            <article class="card" data-card-id="attr-1">
+              <div class="card__image" style="background-image: url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&q=80');"></div>
+              <div class="card__body">
+                <span class="card__category">자연경관</span>
+                <h3 class="card__title">청령산 자연휴양림</h3>
+                <p class="card__text">원시림이 보존된 청정 자연휴양림으로 사계절 아름다운 풍경을 자랑합니다.</p>
+                <div class="card__meta"><span>&#128205; 산청읍</span><span>&#128064; 1,234</span></div>
+              </div>
+            </article>
+            <article class="card" data-card-id="attr-4">
+              <div class="card__image" style="background-image: url('https://images.pexels.com/photos/1460256/pexels-photo-1460256.jpeg?cs=tinysrgb&w=600&h=400&fit=crop');"></div>
+              <div class="card__body">
+                <span class="card__category">자연경관</span>
+                <h3 class="card__title">구만폭포 계곡</h3>
+                <p class="card__text">장장 9단으로 이어지는 웅장한 폭포와 청정 계곡수가 어우러진 명소입니다.</p>
+                <div class="card__meta"><span>&#128205; 신등면</span><span>&#128064; 2,103</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- 문화유산 -->
+        <div class="tab-panel" id="tab-culture" style="display:none;">
+          <div class="card-grid">
+            <article class="card" data-card-id="attr-2">
+              <div class="card__image" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Seated_stone_statue_of_Buddha_at_Samneung-gye_Namsan_in_Gyeongju%2C_Korea_03.jpg/960px-Seated_stone_statue_of_Buddha_at_Samneung-gye_Namsan_in_Gyeongju%2C_Korea_03.jpg');"></div>
+              <div class="card__body">
+                <span class="card__category">문화유산</span>
+                <h3 class="card__title">산청 고삼봉 석불</h3>
+                <p class="card__text">천년의 세월을 품은 석불로, 지역의 깊은 역사와 문화를 만날 수 있습니다.</p>
+                <div class="card__meta"><span>&#128205; 생초면</span><span>&#128064; 987</span></div>
+              </div>
+            </article>
+            <article class="card" data-card-id="attr-5">
+              <div class="card__image" style="background-image: url('https://images.pexels.com/photos/32536917/pexels-photo-32536917.jpeg?cs=tinysrgb&w=600&h=400&fit=crop');"></div>
+              <div class="card__body">
+                <span class="card__category">문화유산</span>
+                <h3 class="card__title">전통 한옥마을</h3>
+                <p class="card__text">조선시대 모습을 간직한 한옥마을에서 전통문화와 숙박을 체험하세요.</p>
+                <div class="card__meta"><span>&#128205; 산청읍</span><span>&#128064; 3,421</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- 체험관광 -->
+        <div class="tab-panel" id="tab-exp" style="display:none;">
+          <div class="card-grid">
+            <article class="card" data-card-id="attr-3">
+              <div class="card__image" style="background-image: url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600&q=80');"></div>
+              <div class="card__body">
+                <span class="card__category">체험관광</span>
+                <h3 class="card__title">맑은물 생태체험장</h3>
+                <p class="card__text">1급수에 사는 물고기를 직접 관찰하고 생태를 체험할 수 있는 가족 명소입니다.</p>
+                <div class="card__meta"><span>&#128205; 금서면</span><span>&#128064; 1,532</span></div>
+              </div>
+            </article>
+            <article class="card" data-card-id="attr-6">
+              <div class="card__image" style="background-image: url('https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=600&q=80');"></div>
+              <div class="card__body">
+                <span class="card__category">체험관광</span>
+                <h3 class="card__title">산나물 채취 체험농장</h3>
+                <p class="card__text">봄철 직접 산나물을 채취하고 향토 요리를 배우는 건강한 체험 프로그램.</p>
+                <div class="card__meta"><span>&#128205; 신안면</span><span>&#128064; 876</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 푸터 ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="../index.html" class="logo">
+            <span class="logo__icon">&#127795;</span>
+            <span>푸른산청</span>
+          </a>
+          <p>자연과 문화가 숨 쉬는 도시, 푸른산청<br>언제나 방문객 여러분을 환영합니다.</p>
+        </div>
+        <div class="footer__col">
+          <h4>사이트맵</h4>
+          <ul>
+            <li><a href="about.html">지역소개</a></li>
+            <li><a href="attractions.html">관광명소</a></li>
+            <li><a href="events.html">축제/이벤트</a></li>
+            <li><a href="products.html">특산물</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>여행안내</h4>
+          <ul>
+            <li><a href="accommodation.html">숙박/음식</a></li>
+            <li><a href="gallery.html">갤러리</a></li>
+            <li><a href="guestbook.html">방명록</a></li>
+            <li><a href="contact.html">방문문의</a></li>
+            <li><a href="about.html#directions">교통안내</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>고객센터</h4>
+          <ul>
+            <li>&#9742; 055-000-0000</li>
+            <li>&#9993; info@greensancheong.kr</li>
+            <li>평일 09:00 ~ 18:00</li>
+            <li>주말/공휴일 휴무</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="current-year"></span> 푸른산청 지역홍보. All rights reserved.</p>
+        <div>
+          <a href="#">개인정보처리방침</a> &nbsp;|&nbsp;
+          <a href="#">이용약관</a> &nbsp;|&nbsp;
+          <a href="#">저작권정책</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" aria-label="맨 위로">&#8593;</button>
+  <script src="../js/main.js"></script>
+</body>
+</html>

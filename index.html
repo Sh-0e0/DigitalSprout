@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="푸른산청 지역 홍보 사이트 - 자연과 문화가 숨 쉬는 도시, 관광명소, 축제, 특산물, 숙박 안내">
+  <meta name="keywords" content="푸른산청, 지역홍보, 관광, 여행, 축제, 특산물">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="푸른산청 - 자연과 문화가 숨 쉬는 도시">
+  <meta property="og:description" content="자연과 문화가 숨 쉬는 도시, 푸른산청 - 관광명소, 축제, 특산물, 숙박 안내">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&q=80">
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+  <title>푸른산청 - 자연과 문화가 숨 쉬는 도시</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ========== 헤더 ========== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__icon">&#127795;</span>
+        <span>푸른산청</span>
+      </a>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link active">홈</a></li>
+          <li><a href="pages/about.html" class="nav__link">지역소개</a></li>
+          <li><a href="pages/attractions.html" class="nav__link">관광명소</a></li>
+          <li><a href="pages/events.html" class="nav__link">축제/이벤트</a></li>
+          <li><a href="pages/products.html" class="nav__link">특산물</a></li>
+          <li><a href="pages/accommodation.html" class="nav__link">숙박/음식</a></li>
+          <li><a href="pages/gallery.html" class="nav__link">갤러리</a></li>
+          <li><a href="pages/guestbook.html" class="nav__link">방명록</a></li>
+        </ul>
+        <a href="pages/contact.html" class="nav__cta">방문문의</a>
+        <button class="nav__toggle" aria-label="메뉴 열기">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== 히어로 슬라이더 ========== -->
+  <section class="hero-slider">
+    <!-- 슬라이드 1 -->
+    <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1600&q=80');">
+      <div class="container hero-slide__content">
+        <span class="hero__badge">&#127881; 2026년 방문의 해</span>
+        <h1 class="hero__title">자연과 문화가 숨 쉬는<br>아름다운 푸른산청</h1>
+        <p class="hero__desc">맑은 물, 맑은 공기, 그리고 따뜻한 사람들의 마음.<br>지금 푸른산청에서 잊지 못할 추억을 만나보세요.</p>
+        <div class="hero__actions">
+          <a href="pages/attractions.html" class="btn btn--primary">관광명소 보기</a>
+          <a href="pages/events.html" class="btn btn--outline">축제 일정</a>
+        </div>
+      </div>
+    </div>
+    <!-- 슬라이드 2 -->
+    <div class="hero-slide" style="background-image: url('https://images.pexels.com/photos/1460256/pexels-photo-1460256.jpeg?cs=tinysrgb&w=1600&h=900&fit=crop');">
+      <div class="container hero-slide__content">
+        <span class="hero__badge">&#127754; 청정 자연의 보고</span>
+        <h1 class="hero__title">9단으로 흐르는<br>장엄한 구만폭포</h1>
+        <p class="hero__desc">1급수 계곡과 웅장한 폭포가 어우러진 명소.<br>힐링이 필요한 당신에게 추천합니다.</p>
+        <div class="hero__actions">
+          <a href="pages/attractions.html" class="btn btn--primary">명소 둘러보기</a>
+          <a href="pages/accommodation.html" class="btn btn--outline">숙박 예약</a>
+        </div>
+      </div>
+    </div>
+    <!-- 슬라이드 3 -->
+    <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1507371341162-763b5e419408?w=1600&q=80');">
+      <div class="container hero-slide__content">
+        <span class="hero__badge">&#127810; 사계절 풍경</span>
+        <h1 class="hero__title">붉게 물드는 가을,<br>단풍 트레킹의 정석</h1>
+        <p class="hero__desc">전문 가이드와 함께하는 가을 산행.<br>사진 콘테스트도 함께 진행됩니다.</p>
+        <div class="hero__actions">
+          <a href="pages/events.html" class="btn btn--primary">축제 일정</a>
+          <a href="pages/gallery.html" class="btn btn--outline">갤러리 보기</a>
+        </div>
+      </div>
+    </div>
+    <button class="hero-slider__prev" aria-label="이전 슬라이드">&#8249;</button>
+    <button class="hero-slider__next" aria-label="다음 슬라이드">&#8250;</button>
+    <div class="hero-slider__dots"></div>
+  </section>
+
+  <!-- ========== 퀵 메뉴 + 날씨 ========== -->
+  <section class="container" style="position: relative; z-index: 2; display: flex; gap: 24px; align-items: flex-start;">
+    <div class="quick-menu" style="flex: 1;">
+      <a href="pages/attractions.html" class="quick-menu__item">
+        <div class="quick-menu__icon">&#127967;</div>
+        <h3 class="quick-menu__title">관광명소</h3>
+        <p class="quick-menu__desc">자연경관 & 문화유산</p>
+      </a>
+      <a href="pages/accommodation.html" class="quick-menu__item">
+        <div class="quick-menu__icon">&#127976;</div>
+        <h3 class="quick-menu__title">숙박안내</h3>
+        <p class="quick-menu__desc">호텔, 펜션, 캠핑장</p>
+      </a>
+      <a href="pages/products.html" class="quick-menu__item">
+        <div class="quick-menu__icon">&#127860;</div>
+        <h3 class="quick-menu__title">향토특산물</h3>
+        <p class="quick-menu__desc">지역 명품 특산물</p>
+      </a>
+      <a href="pages/events.html" class="quick-menu__item">
+        <div class="quick-menu__icon">&#127881;</div>
+        <h3 class="quick-menu__title">축제/행사</h3>
+        <p class="quick-menu__desc">계절별 축제 일정</p>
+      </a>
+    </div>
+    <div class="weather-widget reveal" data-delay="1" style="flex-shrink: 0; margin-top: -50px;"></div>
+  </section>
+
+  <!-- ========== 축제 카운트다운 (기울어진 섹션) ========== -->
+  <section class="countdown-section">
+    <div class="container countdown-section__inner">
+      <div class="countdown-left">
+        <div class="countdown-badge">
+          <span id="cd-badge">D-3</span>
+          <small>COUNTDOWN</small>
+        </div>
+        <div class="countdown-info">
+          <span class="countdown-info__tag">&#128293; 다가오는 축제</span>
+          <h2 class="countdown-info__title">푸른산청 여름밤 별빛 음악회</h2>
+          <p class="countdown-info__date" id="cd-date">&#128197; 청령산 야외무대</p>
+        </div>
+      </div>
+      <div class="countdown-right">
+        <div class="countdown-timer">
+          <div class="countdown-timer__unit">
+            <span class="countdown-timer__num" id="cd-days">3</span>
+            <span class="countdown-timer__label">일</span>
+          </div>
+          <div class="countdown-timer__unit">
+            <span class="countdown-timer__num" id="cd-hours">00</span>
+            <span class="countdown-timer__label">시간</span>
+          </div>
+          <div class="countdown-timer__unit">
+            <span class="countdown-timer__num" id="cd-mins">00</span>
+            <span class="countdown-timer__label">분</span>
+          </div>
+          <div class="countdown-timer__unit">
+            <span class="countdown-timer__num" id="cd-secs">00</span>
+            <span class="countdown-timer__label">초</span>
+          </div>
+        </div>
+        <a href="pages/events.html" class="btn btn--primary" style="margin-top: 20px; width: 100%; text-align: center;">축제 일정 보기</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 추천 관광명소 ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="section__title reveal">
+        <h2>추천 <span class="accent">관광명소</span></h2>
+        <p>푸른산청의 자랑, 꼭 가봐야 할 명소들</p>
+      </div>
+      <div class="card-grid">
+        <article class="card reveal" data-delay="1" data-card-id="attr-1">
+          <div class="card__image" style="background-image: url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&q=80');"></div>
+          <div class="card__body">
+            <span class="card__category">자연경관</span>
+            <h3 class="card__title">청령산 자연휴양림</h3>
+            <p class="card__text">원시림이 보존된 청정 자연휴양림으로 사계절 아름다운 풍경을 자랑합니다.</p>
+            <div class="card__meta">
+              <span>&#128205; 산청읍</span>
+              <span>&#128064; 조회 1,234</span>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-delay="2" data-card-id="attr-2">
+          <div class="card__image" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Seated_stone_statue_of_Buddha_at_Samneung-gye_Namsan_in_Gyeongju%2C_Korea_03.jpg/960px-Seated_stone_statue_of_Buddha_at_Samneung-gye_Namsan_in_Gyeongju%2C_Korea_03.jpg');"></div>
+          <div class="card__body">
+            <span class="card__category">문화유산</span>
+            <h3 class="card__title">산청 고삼봉 석불</h3>
+            <p class="card__text">천년의 세월을 품은 석불로, 지역의 깊은 역사와 문화를 만날 수 있습니다.</p>
+            <div class="card__meta">
+              <span>&#128205; 생초면</span>
+              <span>&#128064; 조회 987</span>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-delay="3" data-card-id="attr-3">
+          <div class="card__image" style="background-image: url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600&q=80');"></div>
+          <div class="card__body">
+            <span class="card__category">체험관광</span>
+            <h3 class="card__title">맑은물 생태체험장</h3>
+            <p class="card__text">1급수에 사는 물고기를 직접 관찰하고 생태를 체험할 수 있는 가족 명소입니다.</p>
+            <div class="card__meta">
+              <span>&#128205; 금서면</span>
+              <span>&#128064; 조회 1,532</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 지역 소개 요약 ========== -->
+  <section class="section section--gray">
+    <div class="container">
+      <div class="section__title reveal">
+        <h2>푸른산청 <span class="accent">한눈에 보기</span></h2>
+        <p>자연, 역사, 사람이 어우러진 살기 좋은 도시</p>
+      </div>
+      <div class="stats reveal" data-delay="1">
+        <div class="stats__item">
+          <h3><span data-count="35" data-suffix="만">0</span></h3>
+          <p>연간 방문객</p>
+        </div>
+        <div class="stats__item">
+          <h3><span data-count="120" data-suffix="여">0</span></h3>
+          <p>관광명소</p>
+        </div>
+        <div class="stats__item">
+          <h3><span data-count="24" data-suffix="개">0</span></h3>
+          <p>연중 축제</p>
+        </div>
+        <div class="stats__item">
+          <h3><span data-count="89" data-suffix="%">0</span></h3>
+          <p>산림보전율</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 축제/행사 소식 ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="section__title reveal">
+        <h2>축제 &amp; <span class="accent">행사 소식</span></h2>
+        <p>지금 푸른산청에서 열리는 다양한 행사</p>
+      </div>
+      <div class="card-grid">
+        <article class="card reveal" data-delay="1">
+          <div class="card__image" style="background-image: url('https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600&q=80');"></div>
+          <div class="card__body">
+            <span class="card__category">축제</span>
+            <h3 class="card__title">푸른산청 산나물 축제</h3>
+            <p class="card__text">봄맞이 산나물 채취 체험과 향토 음식 시식의 장이 열립니다.</p>
+            <div class="card__meta">
+              <span>&#128197; 2026.04.10 ~ 04.13</span>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-delay="2">
+          <div class="card__image" style="background-image: url('https://images.unsplash.com/photo-1530023367847-a683933f4172?w=600&q=80');"></div>
+          <div class="card__body">
+            <span class="card__category">행사</span>
+            <h3 class="card__title">여름밤 별빛 음악회</h3>
+            <p class="card__text">맑은 하늘 아래 펼쳐지는 감성 가득한 야외 음악 공연.</p>
+            <div class="card__meta">
+              <span>&#128197; 2026.07.20 ~ 08.10</span>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-delay="3">
+          <div class="card__image" style="background-image: url('https://images.unsplash.com/photo-1507371341162-763b5e419408?w=600&q=80');"></div>
+          <div class="card__body">
+            <span class="card__category">체험</span>
+            <h3 class="card__title">가을 단풍 트레킹</h3>
+            <p class="card__text">산 전체가 붉게 물드는 가을, 전문 가이드와 함께하는 트레킹.</p>
+            <div class="card__meta">
+              <span>&#128197; 2026.10.05 ~ 11.15</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 공지사항 / 새소식 ========== -->
+  <section class="section section--gray">
+    <div class="container">
+      <div class="reveal" style="display: grid; grid-template-columns: 1fr 1fr; gap: 28px;">
+        <!-- 공지사항 -->
+        <div class="board-list">
+          <div class="board-list__header">
+            <h3>&#128227; 공지사항</h3>
+          </div>
+          <ul>
+            <li class="board-list__item">
+              <a href="#" class="board-list__title">2026년 푸른산청 방문의 해 특별 이벤트 안내</a>
+              <span class="board-list__date">2026.01.15</span>
+            </li>
+            <li class="board-list__item">
+              <a href="#" class="board-list__title">산나물 축제 자원봉사자 모집 공고</a>
+              <span class="board-list__date">2026.01.10</span>
+            </li>
+            <li class="board-list__item">
+              <a href="#" class="board-list__title">관광안내소 운영시간 변경 안내</a>
+              <span class="board-list__date">2026.01.05</span>
+            </li>
+            <li class="board-list__item">
+              <a href="#" class="board-list__title">겨울철 산행 안전 수칙 안내</a>
+              <span class="board-list__date">2025.12.28</span>
+            </li>
+          </ul>
+          <a href="#" class="board-list__more">더보기 +</a>
+        </div>
+        <!-- 새소식 -->
+        <div class="board-list">
+          <div class="board-list__header">
+            <h3>&#128240; 새소식</h3>
+          </div>
+          <ul>
+            <li class="board-list__item">
+              <a href="#" class="board-list__title">청령산 케이블카 리뉴얼 오픈!</a>
+              <span class="board-list__date">2026.01.12</span>
+            </li>
+            <li class="board-list__item">
+              <a href="#" class="board-list__title">향토특산물 온라인몰 정식 오픈</a>
+              <span class="board-list__date">2026.01.08</span>
+            </li>
+            <li class="board-list__item">
+              <a href="#" class="board-list__title">신규 펜션 3곳 숙박예약 가능</a>
+              <span class="board-list__date">2026.01.03</span>
+            </li>
+            <li class="board-list__item">
+              <a href="#" class="board-list__title">겨울 사진 콘테스트 수상작 발표</a>
+              <span class="board-list__date">2025.12.30</span>
+            </li>
+          </ul>
+          <a href="#" class="board-list__more">더보기 +</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 방문 안내 배너 ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="info-banner">
+        <h3>푸른산청으로 오시는 길</h3>
+        <p>교통안내부터 숙박 예약까지, 편리한 여행을 도와드립니다</p>
+        <a href="pages/about.html" class="btn btn--primary">자세히 보기</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 푸터 ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="index.html" class="logo">
+            <span class="logo__icon">&#127795;</span>
+            <span>푸른산청</span>
+          </a>
+          <p>
+            자연과 문화가 숨 쉬는 도시, 푸른산청<br>
+            언제나 방문객 여러분을 환영합니다.
+          </p>
+        </div>
+        <div class="footer__col">
+          <h4>사이트맵</h4>
+          <ul>
+            <li><a href="pages/about.html">지역소개</a></li>
+            <li><a href="pages/attractions.html">관광명소</a></li>
+            <li><a href="pages/events.html">축제/이벤트</a></li>
+            <li><a href="pages/products.html">특산물</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>여행안내</h4>
+          <ul>
+            <li><a href="pages/accommodation.html">숙박/음식</a></li>
+            <li><a href="pages/gallery.html">갤러리</a></li>
+            <li><a href="pages/guestbook.html">방명록</a></li>
+            <li><a href="pages/contact.html">방문문의</a></li>
+            <li><a href="pages/about.html#directions">교통안내</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>고객센터</h4>
+          <ul>
+            <li>&#9742; 055-000-0000</li>
+            <li>&#9993; info@greensancheong.kr</li>
+            <li>평일 09:00 ~ 18:00</li>
+            <li>주말/공휴일 휴무</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="current-year"></span> 푸른산청 지역홍보. All rights reserved.</p>
+        <div>
+          <a href="#">개인정보처리방침</a> &nbsp;|&nbsp;
+          <a href="#">이용약관</a> &nbsp;|&nbsp;
+          <a href="#">저작권정책</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 상단 이동 버튼 -->
+  <button class="scroll-top" aria-label="맨 위로">&#8593;</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="푸른산청 갤러리 - 사계절 풍경, 축제, 명소 사진 갤러리">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="갤러리 - 푸른산청">
+  <meta property="og:description" content="푸른산청 갤러리 - 사계절 풍경, 축제, 명소 사진 갤러리">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1507371341162-763b5e419408?w=1200&q=80">
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+  <title>갤러리 - 푸른산청</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* 갤러리 전용 스타일 */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .gallery-item {
+      position: relative;
+      height: 260px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      cursor: pointer;
+      background-size: cover;
+      background-position: center;
+      background-color: var(--bg-gray);
+    }
+    .gallery-item::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.6), transparent 60%);
+      opacity: 0;
+      transition: opacity var(--transition);
+    }
+    .gallery-item:hover::after {
+      opacity: 1;
+    }
+    .gallery-item__caption {
+      position: absolute;
+      bottom: 16px;
+      left: 16px;
+      right: 16px;
+      color: var(--white);
+      z-index: 1;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: var(--transition);
+    }
+    .gallery-item:hover .gallery-item__caption {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .gallery-item__caption h3 {
+      font-size: 1.1rem;
+      margin-bottom: 4px;
+    }
+    .gallery-item__caption p {
+      font-size: 0.85rem;
+      opacity: 0.9;
+    }
+    @media (max-width: 768px) {
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 480px) {
+      .gallery-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== 헤더 ========== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="../index.html" class="logo">
+        <span class="logo__icon">&#127795;</span>
+        <span>푸른산청</span>
+      </a>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="../index.html" class="nav__link">홈</a></li>
+          <li><a href="about.html" class="nav__link">지역소개</a></li>
+          <li><a href="attractions.html" class="nav__link">관광명소</a></li>
+          <li><a href="events.html" class="nav__link">축제/이벤트</a></li>
+          <li><a href="products.html" class="nav__link">특산물</a></li>
+          <li><a href="accommodation.html" class="nav__link">숙박/음식</a></li>
+          <li><a href="gallery.html" class="nav__link active">갤러리</a></li>
+          <li><a href="guestbook.html" class="nav__link">방명록</a></li>
+        </ul>
+        <a href="contact.html" class="nav__cta">방문문의</a>
+        <button class="nav__toggle" aria-label="메뉴 열기">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== 페이지 헤더 ========== -->
+  <section class="page-header">
+    <div class="container">
+      <h1>갤러리</h1>
+      <p>푸른산청의 아름다운 순간들을 감상하세요</p>
+    </div>
+  </section>
+
+  <!-- ========== 빵조각 ========== -->
+  <nav class="breadcrumb">
+    <div class="container">
+      <ol>
+        <li><a href="../index.html">홈</a></li>
+        <li>갤러리</li>
+      </ol>
+    </div>
+  </nav>
+
+  <!-- ========== 갤러리 ========== -->
+  <section class="section">
+    <div class="container" data-tabs>
+      <div class="section__title reveal">
+        <h2>사진 <span class="accent">갤러리</span></h2>
+        <p>사계절 풍경부터 축제 현장까지 — 이미지를 클릭하면 확대됩니다</p>
+      </div>
+
+      <div class="tabs">
+        <div class="tab active" data-tab="tab-season">사계절 풍경</div>
+        <div class="tab" data-tab="tab-festival">축제 현장</div>
+        <div class="tab" data-tab="tab-nature">자연</div>
+        <div class="tab" data-tab="tab-food">음식</div>
+      </div>
+
+      <!-- 사계절 풍경 -->
+      <div class="tab-panel active" id="tab-season">
+        <div class="gallery-grid">
+          <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&q=80');">
+            <div class="gallery-item__caption"><h3>청령산 봄 풍경</h3><p>새싹이 돋아나는 푸른봄</p></div>
+          </div>
+          <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80');">
+            <div class="gallery-item__caption"><h3>여름 녹음</h3><p>울창한 숲과 맑은 하늘</p></div>
+          </div>
+          <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1507371341162-763b5e419408?w=600&q=80');">
+            <div class="gallery-item__caption"><h3>가을 단풍</h3><p>붉게 물든 산하</p></div>
+          </div>
+          <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1483921020237-2ff51e8e4b22?w=600&q=80');">
+            <div class="gallery-item__caption"><h3>겨울 설경</h3><p>하얀 눈 덮인 한옥마을</p></div>
+          </div>
+          <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600&q=80');">
+            <div class="gallery-item__caption"><h3>맑은 계곡</h3><p>사계절 흐르는 1급수</p></div>
+          </div>
+          <div class="gallery-item" style="background-image: url('https://images.pexels.com/photos/1460256/pexels-photo-1460256.jpeg?cs=tinysrgb&w=600&h=400&fit=crop');">
+            <div class="gallery-item__caption"><h3>구만폭포</h3><p>9단으로 떨어지는 웅장함</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 축제 현장 -->
+      <div class="tab-panel" id="tab-festival" style="display:none;">
+        <div class="gallery-grid">
+          <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600&q=80');">
+            <div class="gallery-item__caption"><h3>산나물 축제</h3><p>봄의 향연</p></div>
+          </div>
+          <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1530023367847-a683933f4172?w=600&q=80');">
+            <div class="gallery-item__caption"><h3>별빛 음악회</h3><p>여름밤의 낭만</p></div>
+          </div>
+          <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600&q=80');">
+            <div class="gallery-item__caption"><h3>단풍 트레킹</h3><p>가을 산행</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 자연 -->
+      <div class="tab-panel" id="tab-nature" style="display:none;">
+        <div class="gallery-grid">
+          <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&q=80');">
+            <div class="gallery-item__caption"><h3>원시림</h3><p>보존된 청정 자연</p></div>
+          </div>
+          <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600&q=80');">
+            <div class="gallery-item__caption"><h3>생태체험장</h3><p>1급수 생태계</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 음식 -->
+      <div class="tab-panel" id="tab-food" style="display:none;">
+        <div class="gallery-grid">
+          <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1552611052-33e04de081de?w=600&q=80');">
+            <div class="gallery-item__caption"><h3>산나물 정식</h3><p>봄의 맛</p></div>
+          </div>
+          <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&q=80');">
+            <div class="gallery-item__caption"><h3>손두부 비빔밥</h3><p>향토의 맛</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 페이지네이션 -->
+      <div class="pagination" data-per-page="4">
+        <a href="#">&laquo;</a>
+        <a href="#" class="active">1</a>
+        <a href="#">2</a>
+        <a href="#">3</a>
+        <a href="#">&raquo;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 사진 콘테스트 배너 ========== -->
+  <section class="section section--gray">
+    <div class="container">
+      <div class="info-banner">
+        <h3>푸른산청 사진 콘테스트</h3>
+        <p>나만의 푸른산청 순간을 사진으로 남기고 참여하세요!</p>
+        <a href="#" class="btn btn--primary">참여하기 &#128247;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 푸터 ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="../index.html" class="logo">
+            <span class="logo__icon">&#127795;</span>
+            <span>푸른산청</span>
+          </a>
+          <p>자연과 문화가 숨 쉬는 도시, 푸른산청<br>언제나 방문객 여러분을 환영합니다.</p>
+        </div>
+        <div class="footer__col">
+          <h4>사이트맵</h4>
+          <ul>
+            <li><a href="about.html">지역소개</a></li>
+            <li><a href="attractions.html">관광명소</a></li>
+            <li><a href="events.html">축제/이벤트</a></li>
+            <li><a href="products.html">특산물</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>여행안내</h4>
+          <ul>
+            <li><a href="accommodation.html">숙박/음식</a></li>
+            <li><a href="gallery.html">갤러리</a></li>
+            <li><a href="guestbook.html">방명록</a></li>
+            <li><a href="contact.html">방문문의</a></li>
+            <li><a href="about.html#directions">교통안내</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>고객센터</h4>
+          <ul>
+            <li>&#9742; 055-000-0000</li>
+            <li>&#9993; info@greensancheong.kr</li>
+            <li>평일 09:00 ~ 18:00</li>
+            <li>주말/공휴일 휴무</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="current-year"></span> 푸른산청 지역홍보. All rights reserved.</p>
+        <div>
+          <a href="#">개인정보처리방침</a> &nbsp;|&nbsp;
+          <a href="#">이용약관</a> &nbsp;|&nbsp;
+          <a href="#">저작권정책</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" aria-label="맨 위로">&#8593;</button>
+  <script src="../js/main.js"></script>
+</body>
+</html>
